@@ -1,0 +1,81 @@
+.dashboard-container {
+  padding: 24px;
+  background: #f5f7fb;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ===== HEADER ===== */
+.dashboard-container .dashboard-header h2 {
+  margin: 0;
+  font-size: 22px;
+  color: #111;
+}
+
+.dashboard-container .dashboard-header p {
+  margin: 4px 0 0;
+  color: #666;
+  font-size: 14px;
+}
+
+/* ===== CARD BASE ===== */
+.dashboard-container .dashboard-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  border: 1px solid #e6e8f0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+/* LARGE CARD */
+.dashboard-container .dashboard-card.large {
+  padding: 20px;
+}
+
+/* TITLE */
+.dashboard-container .card-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #111;
+}
+
+/* GRID */
+.dashboard-container .dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+/* TEXT INSIDE CARDS */
+.dashboard-container .dashboard-card p {
+  margin: 0;
+  color: #111;   /* FIX: changed from gray to black */
+  font-size: 13px;
+}
+
+.dashboard-container .dashboard-card h2 {
+  margin: 6px 0 0;
+  font-size: 22px;
+  color: #111;   /* FIX: black text */
+}
+
+/* ALERTS */
+.dashboard-container .alert-list p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.dashboard-container .warning {
+  color: #d97706;
+}
+
+.dashboard-container .danger {
+  color: #dc2626;
+}
+
+.dashboard-container .ok-text {
+  color: #16a34a;
+}

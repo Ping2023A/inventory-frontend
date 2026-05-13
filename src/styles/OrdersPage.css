@@ -1,0 +1,108 @@
+
+/* =========================
+   ORDERS PAGE LAYOUT
+========================= */
+
+.orders-page {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* =========================
+   CARDS (CLEAN DASHBOARD STYLE)
+========================= */
+
+.orders-page .cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.orders-page .card {
+  padding: 18px;
+  border-radius: 8px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.orders-page .card p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.orders-page .card h2 {
+  font-size: 26px;
+  margin-top: 5px;
+}
+
+/* COLORS */
+.orders-page .card.blue {
+  background: #2a7bd1;
+}
+
+.orders-page .card.orange {
+  background: #d38b24;
+}
+
+.orders-page .card.green {
+  background: #35b44a;
+}
+
+.orders-page .card.red {
+  background: #d82323;
+}
+
+/* =========================
+   TABLE SECTION (UNCHANGED STYLE)
+========================= */
+
+.table-section {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: #d9d9d9;
+  padding: 16px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.table-header {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.table-header input,
+.table-header select {
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #999;
+}
+
+.table-wrapper {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  background: white;
+  border-radius: 6px;
+}
+
+.table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-wrapper th,
+.table-wrapper td {
+  padding: 12px 14px;
+}
+
+.table-wrapper thead {
+  position: sticky;
+  top: 0;
+  background: #bdbdbd;
+}

@@ -1,0 +1,202 @@
+/* =========================
+   PRODUCT PAGE BASE
+========================= */
+
+.product-page {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 0;
+  overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.product-page .cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  width: 100%;
+}
+
+.product-page .card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  border-left: 5px solid #3b82f6;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: 0.2s ease;
+  min-width: 0;
+}
+
+.product-page .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(59, 130, 246, 0.15);
+}
+
+.product-page .card h2 {
+  color: #1d4ed8;
+}
+
+.product-page .card p {
+  color: #64748b;
+}
+
+/* =========================
+   TABLE SECTION
+========================= */
+
+.product-page .table-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  gap: 15px;
+  overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* =========================
+   SEARCH BAR
+========================= */
+
+.product-page .table-section input {
+  width: 260px;
+  max-width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.product-page .table-section input:focus {
+  border-color: #6ea7ff;
+  box-shadow: 0 0 0 2px rgba(110, 167, 255, 0.2);
+}
+
+/* =========================
+   TABLE WRAPPER
+========================= */
+
+.product-page .table-wrapper {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* =========================
+   TABLE BASE
+========================= */
+
+.product-page table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+/* =========================
+   HEADERS
+========================= */
+
+.product-page th {
+  background: #f8f8f8;
+  padding: 14px 12px;
+  font-weight: 600;
+  color: #333;
+  text-align: left;
+  font-size: 15px;
+}
+
+/* =========================
+   TABLE DATA
+========================= */
+
+.product-page td {
+  padding: 14px 12px;
+  color: #222;
+  vertical-align: middle;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+/* =========================
+   ROWS
+========================= */
+
+.product-page tr {
+  height: 60px;
+}
+
+.product-page tbody tr:hover {
+  background: #f5f9ff;
+}
+
+/* =========================
+   COLUMN SIZES
+========================= */
+
+.product-page th:nth-child(1),
+.product-page td:nth-child(1) {
+  width: 20%;
+}
+
+.product-page th:nth-child(2),
+.product-page td:nth-child(2) {
+  width: 30%;
+}
+
+.product-page th:nth-child(3),
+.product-page td:nth-child(3) {
+  width: 12%;
+  text-align: center;
+}
+
+.product-page th:nth-child(4),
+.product-page td:nth-child(4) {
+  width: 18%;
+  text-align: center;
+}
+
+.product-page th:nth-child(5),
+.product-page td:nth-child(5) {
+  width: 20%;
+  text-align: center;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+  .product-page .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .product-page .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .product-page .table-section input {
+    width: 100%;
+  }
+
+  .product-page th,
+  .product-page td {
+    font-size: 13px;
+    padding: 10px;
+  }
+}

@@ -1,0 +1,129 @@
+/* SUPPLIERS / ORDERS PAGE */
+
+.inventory-page {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 0;
+  overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.inventory-page .table-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  gap: 10px;
+  overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* SEARCH BAR */
+
+.inventory-page .table-header {
+  display: flex;
+  align-items: center;
+}
+
+.inventory-page .table-header input {
+  width: 260px;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.inventory-page .table-header input:focus {
+  border-color: #6ea7ff;
+  box-shadow: 0 0 0 2px rgba(110, 167, 255, 0.2);
+}
+
+/* TABLE WRAPPER */
+
+.inventory-page .table-wrapper {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* TABLE */
+
+.inventory-page table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.inventory-page th {
+  background: #f8f8f8;
+  padding: 12px;
+  font-weight: 600;
+  color: #333;
+  text-align: left;
+}
+
+.inventory-page td {
+  padding: 12px;
+  color: #222;
+  vertical-align: middle;
+  overflow-wrap: break-word;
+}
+
+/* ROWS */
+
+.inventory-page tbody tr:hover {
+  background: #f5f9ff;
+}
+
+.inventory-page tr {
+  height: 45px;
+}
+
+/* ORDER COLUMNS */
+
+.inventory-page th:nth-child(1),
+.inventory-page td:nth-child(1) {
+  width: 18%;
+}
+
+.inventory-page th:nth-child(2),
+.inventory-page td:nth-child(2) {
+  width: 22%;
+}
+
+.inventory-page th:nth-child(3),
+.inventory-page td:nth-child(3) {
+  width: 20%;
+}
+
+.inventory-page th:nth-child(4),
+.inventory-page td:nth-child(4) {
+  width: 8%;
+  text-align: center;
+}
+
+.inventory-page th:nth-child(5),
+.inventory-page td:nth-child(5) {
+  width: 12%;
+  text-align: center;
+}
+
+.inventory-page th:nth-child(6),
+.inventory-page td:nth-child(6) {
+  width: 12%;
+}
+
+.inventory-page th:nth-child(7),
+.inventory-page td:nth-child(7) {
+  width: 18%;
+  white-space: nowrap;
+  text-align: center;
+}
